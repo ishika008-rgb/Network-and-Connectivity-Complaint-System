@@ -1,0 +1,159 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Assignment Configuration Sheet | 230210107069</title>
+<style>
+  body { font-family: 'Segoe UI', sans-serif; max-width: 800px; margin: 40px auto; color: #1a1a1a; }
+  h1 { color: #0a2463; border-bottom: 3px solid #3e92cc; padding-bottom: 10px; }
+  h2 { color: #0a2463; margin-top: 30px; }
+  table { width: 100%; border-collapse: collapse; margin: 16px 0; }
+  th, td { border: 1px solid #dee2e6; padding: 10px 14px; text-align: left; }
+  th { background: #0a2463; color: #fff; }
+  tr:nth-child(even) { background: #f8f9fa; }
+  .calc { background: #e8f4ff; border: 1px solid #3e92cc; border-radius: 8px; padding: 16px; font-family: monospace; font-size: 0.95rem; line-height: 1.8; }
+  .highlight { background: #fff3cd; font-weight: bold; }
+  .badge { background: #0a2463; color: #fff; padding: 3px 10px; border-radius: 4px; font-size: 0.85rem; }
+  @media print { body { margin: 10px; } }
+</style>
+</head>
+<body>
+<h1>📋 Assignment Configuration Sheet</h1>
+
+<table>
+  <tr><th>Field</th><th>Value</th></tr>
+  <tr><td>Institution</td><td>Government Engineering College, Bhavnagar</td></tr>
+  <tr><td>Department</td><td>Computer Engineering</td></tr>
+  <tr><td>Subject</td><td>Web Programming (3160713)</td></tr>
+  <tr><td>Enrollment Number</td><td><strong>230210107069</strong></td></tr>
+  <tr><td>Assignment</td><td>Personalized Area-Based Complaint & Resolution Tracking System</td></tr>
+</table>
+
+<h2>🔢 Step-by-Step Calculation</h2>
+<div class="calc">
+<strong>Step 1: Identify Student Type</strong><br>
+  Enrollment starts with <strong>230210107</strong> → Regular Student → <strong>B = 0</strong><br><br>
+
+<strong>Step 2: Extract Serial Number</strong><br>
+  Enrollment: 230210107<u>069</u> → Last 3 digits = 069 → <strong>S = 69</strong><br><br>
+
+<strong>Step 3: Compute Unique Code</strong><br>
+  U = S + (80 × B) = 69 + (80 × 0) = 69 + 0 = <strong>U = 69</strong><br><br>
+
+<strong>Step 4: Complaint Domain</strong><br>
+  D = ((U − 1) mod 8) + 1 = ((69 − 1) mod 8) + 1 = (68 mod 8) + 1 = 4 + 1 = <strong>D = 5</strong><br><br>
+
+<strong>Step 5: Area Model</strong><br>
+  A = ((U − 1) mod 4) + 1 = ((69 − 1) mod 4) + 1 = (68 mod 4) + 1 = 0 + 1 = <strong>A = 1</strong><br><br>
+
+<strong>Step 6: Initial Response SLA</strong><br>
+  5 + ((U − 1) mod 4) = 5 + ((68) mod 4) = 5 + 0 = <strong>5 Hours</strong><br><br>
+
+<strong>Step 7: Resolution SLA</strong><br>
+  24 + (((U − 1) mod 6) × 6) = 24 + ((68 mod 6) × 6) = 24 + (2 × 6) = 24 + 12 = <strong>36 Hours</strong><br><br>
+
+<strong>Step 8: Special Rule</strong><br>
+  U = 69 → Odd → <strong>Repeated Complaint Flagging</strong><br>
+  (If same area & category complaint filed within 7 days → flag as Repeated)<br><br>
+
+<strong>Step 9: Mandatory Report</strong><br>
+  R = ((U − 1) mod 6) + 1 = ((68) mod 6) + 1 = 2 + 1 = <strong>R = 3</strong>
+</div>
+
+<h2>📊 Final Configuration Summary</h2>
+<table>
+  <tr><th>Parameter</th><th>Formula</th><th>Result</th></tr>
+  <tr><td>Student Type</td><td>Starts with 230210107</td><td><strong>Regular (B = 0)</strong></td></tr>
+  <tr><td>Serial Number (S)</td><td>Last 3 digits of enrollment</td><td><strong>69</strong></td></tr>
+  <tr><td>Unique Code (U)</td><td>S + (80 × B)</td><td><strong>69</strong></td></tr>
+  <tr class="highlight"><td>Complaint Domain (D=5)</td><td>((U−1) mod 8) + 1 = 5</td><td><strong>Network and Connectivity Issues</strong></td></tr>
+  <tr class="highlight"><td>Area Model (A=1)</td><td>((U−1) mod 4) + 1 = 1</td><td><strong>Zone → Sector → Spot</strong></td></tr>
+  <tr class="highlight"><td>Initial Response SLA</td><td>5 + ((U−1) mod 4) = 5</td><td><strong>5 Hours</strong></td></tr>
+  <tr class="highlight"><td>Resolution SLA</td><td>24 + (((U−1) mod 6)×6) = 36</td><td><strong>36 Hours</strong></td></tr>
+  <tr class="highlight"><td>Special Rule</td><td>U = 69 (Odd)</td><td><strong>Repeated Complaint Flagging within 7 days</strong></td></tr>
+  <tr class="highlight"><td>Mandatory Report (R=3)</td><td>((U−1) mod 6) + 1 = 3</td><td><strong>Staff Performance Summary</strong></td></tr>
+</table>
+
+<h2>🗂 Complaint Categories (Domain: Network & Connectivity)</h2>
+<table>
+  <tr><th>#</th><th>Category</th><th>Description</th></tr>
+  <tr><td>1</td><td>WiFi Not Working</td><td>Complete WiFi outage in the area</td></tr>
+  <tr><td>2</td><td>Slow Internet Speed</td><td>Internet speed below acceptable threshold</td></tr>
+  <tr><td>3</td><td>Router / Switch Fault</td><td>Hardware fault in network router or switch</td></tr>
+  <tr><td>4</td><td>LAN Cable Disconnected</td><td>Physical LAN port or cable issue</td></tr>
+  <tr><td>5</td><td>Network Login Issue</td><td>Unable to authenticate on campus network</td></tr>
+  <tr><td>6</td><td>IP Conflict / DHCP Error</td><td>Devices getting incorrect or conflicting IPs</td></tr>
+  <tr><td>7</td><td>Firewall / Access Block</td><td>Legitimate sites or services blocked incorrectly</td></tr>
+  <tr><td>8</td><td>VPN / Remote Access Issue</td><td>Issues with VPN connectivity for remote users</td></tr>
+</table>
+
+<h2>🗺 Area Hierarchy (Model A=1: Zone → Sector → Spot)</h2>
+<table>
+  <tr><th>Zone</th><th>Sector</th><th>Spot Examples</th></tr>
+  <tr><td>Academic Zone</td><td>CS & IT Block</td><td>CS Lab 1, CS Lab 2, Server Room</td></tr>
+  <tr><td>Academic Zone</td><td>Science & Maths Block</td><td>Physics Lab, Chemistry Lab</td></tr>
+  <tr><td>Academic Zone</td><td>Central Library</td><td>Reading Hall, Digital Library Corner</td></tr>
+  <tr><td>Hostel Zone</td><td>Boys Hostel A/B</td><td>Room Blocks, Common Rooms</td></tr>
+  <tr><td>Hostel Zone</td><td>Girls Hostel</td><td>Girls Common Room</td></tr>
+  <tr><td>Administrative Zone</td><td>Main Office Wing</td><td>Principal Office, Conference Hall</td></tr>
+  <tr><td>Sports Zone</td><td>Indoor/Outdoor</td><td>Badminton Court, Cricket Ground</td></tr>
+</table>
+
+<h2>🔄 Complaint Workflow</h2>
+<p>Submitted → Verified → Assigned → In Progress → Resolved → Closed<br>
+Special states: Escalated (SLA breach), Reopened</p>
+
+<h2>📁 Project Structure</h2>
+<pre style="background:#f8f9fa;padding:16px;border-radius:8px;font-size:.88rem;">
+complaint_system/
+├── index.php                    (Login page)
+├── logout.php
+├── dashboard.php                (Role-based dashboard)
+├── config/
+│   └── db.php                   (DB config + SLA constants)
+├── includes/
+│   ├── auth.php                 (Session management)
+│   └── functions.php            (Utilities: SLA, repeated check, upload)
+├── complainant/
+│   ├── register.php             (File complaint + AJAX dropdowns)
+│   ├── my_complaints.php
+│   └── track.php                (Live tracking via AJAX)
+├── staff/
+│   ├── my_tasks.php
+│   └── update_status.php        (Status workflow + action proof upload)
+├── admin/
+│   ├── assign.php               (Verify + assign complaints)
+│   └── manage_areas.php
+├── api/
+│   ├── get_areas.php            (Dependent dropdown API)
+│   ├── check_repeated.php       (Repeated check API - Odd Rule U=69)
+│   ├── track_complaint.php      (JSON API Endpoint 1)
+│   └── staff_performance_api.php(JSON API Endpoint 2 - Mandatory R=3)
+├── reports/
+│   └── staff_performance.php    (HTML Report R=3)
+└── assets/
+    ├── css/ | js/
+    └── uploads/
+        ├── complaint_proof/
+        └── action_proof/
+</pre>
+
+<h2>🔗 API Endpoints</h2>
+<table>
+  <tr><th>Endpoint</th><th>Method</th><th>Description</th></tr>
+  <tr><td>/api/get_areas.php?parent_id=&amp;level=</td><td>GET</td><td>Fetch sectors/spots for dependent dropdowns</td></tr>
+  <tr><td>/api/check_repeated.php?spot_id=&amp;category_id=</td><td>GET</td><td>Check repeated complaint (Odd Rule U=69)</td></tr>
+  <tr><td>/api/track_complaint.php?code=CMP-YYYY-NNNN</td><td>GET</td><td>Full complaint tracking with timeline</td></tr>
+  <tr><td>/api/staff_performance_api.php</td><td>GET</td><td>Staff performance summary (Mandatory R=3)</td></tr>
+</table>
+
+<h2>⭐ Extra Feature Implemented</h2>
+<p><strong>Cookie-based Recent Area Selection:</strong> When a complainant files a complaint, the selected Zone → Sector → Spot is saved in a browser cookie (<code>recent_area</code>). On the next visit to the registration form, the dropdowns are pre-filled automatically from this cookie, saving time for repeat users filing complaints in the same area.</p>
+
+<br>
+<p style="text-align:right; color:#6c757d; font-size:.85rem;">
+  Generated: <?php echo date('d F Y'); ?> |
+  Student: 230210107069 | Prof. C. A. Vyas | GEC Bhavnagar
+</p>
+</body>
+</html>
